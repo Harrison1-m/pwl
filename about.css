@@ -1,15 +1,20 @@
+/* About Us Styles - Powerful Leather Works */
+
 .our-story {
-  padding: 60px 20px;
-  max-width: 1200px;
+  padding: 80px 20px;
+  max-width: 1280px;
   margin: 0 auto;
   display: flex;
   align-items: center;
-  gap: 50px;
+  gap: 60px;
 }
 
 .our-story img {
   width: 50%;
-  border-radius: 10px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  object-fit: cover;
+  height: 450px;
 }
 
 .story-content {
@@ -17,206 +22,179 @@
 }
 
 .our-story h2 {
-  font-size: 2.2rem;
+  font-size: clamp(2rem, 3vw, 2.5rem);
   margin-bottom: 20px;
-  color: #0066cc;
+  color: var(--primary-dark);
+  font-weight: 800;
 }
 
 .our-story p {
-  font-size: 1.1rem;
-  margin-bottom: 15px;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  line-height: 1.7;
 }
 
 /* Mission and Vision Section */
 .mission-vision {
-  background-color: #f0f0f0;
-  padding: 60px 20px;
+  background-color: var(--white);
+  padding: 80px 20px;
   text-align: center;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
 }
 
 .mission-vision h2 {
-  font-size: 2.2rem;
-  margin-bottom: 40px;
-  color: #0066cc;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  margin-bottom: 50px;
+  color: var(--primary-dark);
+  font-weight: 800;
 }
 
 .mission-content,
 .vision-content {
-  max-width: 800px;
-  margin: 0 auto 40px;
-  padding: 20px;
-  background-color: #fff;
-  border-radius: 10px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 0 auto 30px;
+  padding: 35px;
+  background-color: var(--bg-body);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  text-align: left;
 }
 
 .mission-content h3,
 .vision-content h3 {
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   margin-bottom: 15px;
-  color: #ff6b35;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.mission-content p,
+.vision-content p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
 }
 
 /* Meet the Team Section */
 .meet-team {
-  padding: 60px 20px;
+  padding: 80px 20px;
   text-align: center;
+  background-color: var(--bg-body);
 }
 
 .meet-team h2 {
-  font-size: 2.2rem;
-  margin-bottom: 40px;
-  color: #0066cc;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  margin-bottom: 50px;
+  color: var(--primary-dark);
+  font-weight: 800;
 }
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 30px;
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
 }
 
 .team-member {
-  background-color: #fff;
-  border-radius: 10px;
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
+  text-align: left;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
 }
 
 .team-member img {
   width: 100%;
-  height: 250px;
+  height: 280px;
   object-fit: cover;
 }
 
 .team-member h3 {
-  font-size: 1.3rem;
-  margin: 15px 0 5px;
+  font-size: 1.25rem;
+  margin: 20px 20px 5px;
+  color: var(--primary-dark);
+  font-weight: 700;
 }
 
 .team-member p {
-  color: #666;
-  padding: 0 15px 15px;
+  color: var(--text-muted);
+  padding: 0 20px 25px;
+  font-size: 0.95rem;
 }
 
 /* Why Choose Us Section */
 .why-choose-us {
-  background-color: #f0f0f0;
-  padding: 60px 20px;
+  padding: 80px 20px;
+  background-color: var(--white);
   text-align: center;
+  border-top: 1px solid var(--border-color);
 }
 
 .why-choose-us h2 {
-  font-size: 2.2rem;
-  margin-bottom: 40px;
-  color: #0066cc;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  margin-bottom: 50px;
+  color: var(--primary-dark);
+  font-weight: 800;
 }
 
-.choose-grid {
+.features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 30px;
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
 }
 
-.choose-card {
-  background-color: #fff;
-  border-radius: 10px;
-  padding: 30px 20px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+.feature-card {
+  background-color: var(--bg-body);
+  border-radius: var(--radius-lg);
+  padding: 35px 25px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  text-align: left;
 }
 
-.choose-card i {
+.feature-card i {
   font-size: 2.5rem;
-  color: #ff6b35;
-  margin-bottom: 15px;
-}
-
-.choose-card h3 {
-  font-size: 1.3rem;
-  margin-bottom: 10px;
-}
-
-/* Testimonials Section */
-.testimonials {
-  padding: 60px 20px;
-  text-align: center;
-  background-color: #fff;
-}
-
-.testimonials h2 {
-  font-size: 2.2rem;
-  margin-bottom: 40px;
-  color: #0066cc;
-}
-
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.testimonial-card {
-  background-color: #f9f9f9;
-  border-radius: 10px;
-  padding: 25px 20px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-}
-
-.testimonial-card p {
-  font-style: italic;
-  margin-bottom: 15px;
-}
-
-.testimonial-card .author {
-  font-weight: bold;
-  color: #0066cc;
-}
-
-/* CTA Section */
-.cta-section {
-  background:
-    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url("https://via.placeholder.com/1920x600/0066cc/ffffff?text=Connect+With+Us")
-      no-repeat center center/cover;
-  padding: 80px 20px;
-  text-align: center;
-  color: #fff;
-}
-
-.cta-section h2 {
-  font-size: 2.2rem;
-  margin-bottom: 30px;
-}
-
-.cta-button {
-  background-color: #ff6b35;
-  color: #fff;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 5px;
-  font-size: 1.1rem;
-  cursor: pointer;
-  text-decoration: none;
+  margin-bottom: 20px;
   display: inline-block;
 }
 
-.cta-button:hover {
-  background-color: #e55a2b;
+.feature-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  color: var(--primary-dark);
+  font-weight: 700;
 }
 
-/* Responsive Design */
+.feature-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
 @media (max-width: 768px) {
   .our-story {
     flex-direction: column;
   }
-
   .our-story img,
   .story-content {
     width: 100%;
+  }
+  .our-story img {
+    height: 300px;
   }
 }

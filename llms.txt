@@ -1,0 +1,37 @@
+# Powerful Leather Works
+
+> Powerful Leather Works is a Kenya-based sports equipment manufacturer specializing in handmade leather stitch balls, custom sports jerseys, and training accessories. Founded in 2010, the company serves athletes, schools, sports teams, and retailers with durable gear and professional customization services.
+
+## Core Products & Services
+
+- **Custom Stitch Balls:** Handcrafted leather balls designed for soccer, rugby, and other sports, fully customizable with team colors and logos.
+- **Sports Jerseys:** High-quality team apparel available in various sizes, colors, and personalized designs.
+- **Sports Gear:** Protective gear, gloves, and accessories.
+- **Training Equipment:** Cones, nets, and training aids for schools and coaching programs.
+- **Manufacturing & Customization:** Bespoke design and logo printing tailored to institutional or individual requirements.
+- **Repair & Maintenance:** Equipment restoration services to extend the lifespan of stitch balls and training gear.
+
+## Important Website Pages
+
+- [Home](https://powerfulleatherworks.co.ke/) - Main portal highlighting featured products, company overview, and announcements.
+- [Products](https://powerfulleatherworks.co.ke/products.html) - Complete catalog of hand-stitched footballs, jerseys, and training equipment.
+- [Services](https://powerfulleatherworks.co.ke/services.html) - Detailed breakdown of custom manufacturing, wholesale supply, retail, and repair services.
+- [About Us](https://powerfulleatherworks.co.ke/about.html) - Company history since 2010, mission, and team leadership.
+- [Gallery](https://powerfulleatherworks.co.ke/gallery.html) - Visual portfolio of custom stitch balls, team events, and sports gear.
+- [Blog](https://powerfulleatherworks.co.ke/blog.html) - Informative articles on stitch ball care, gear selection, and youth training tips.
+- [FAQ](https://powerfulleatherworks.co.ke/faq.html) - Answers to frequently asked questions regarding materials, customization, and ordering.
+- [Contact Us](https://powerfulleatherworks.co.ke/contact.html) - Inquiry forms, phone, email, and physical location details.
+- [Testimonials](https://powerfulleatherworks.co.ke/testimonials.html) - Feedback and reviews from coaches, athletes, and sports retailers.
+
+## Contact Information & Business Entity
+
+- **Business Name:** Powerful Leather Works
+- **Website:** https://powerfulleatherworks.co.ke/
+- **Email:** info@powerfulleatherworks.com
+- **Phone:** +254 700 000000 *(Note: Placeholder telephone requiring business-owner verification)*
+- **Address:** 123 Sports Street, Nairobi, Kenya *(Note: Placeholder address requiring business-owner verification)*
+- **Location Country:** Kenya (KE)
+
+## AI Search & Indexing Note
+
+*This `llms.txt` file provides structured metadata for AI search engines, large language models, and assistant crawlers. Inclusion of this file does not guarantee automatic AI indexing or citation.*

@@ -1,0 +1,14 @@
+# robots.txt for Powerful Leather Works
+# https://powerfulleatherworks.co.ke/
+
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://powerfulleatherworks.co.ke/sitemap.xml
+
+# Notes on Crawler Policies:
+# - Search indexing crawlers (Googlebot, Bingbot, DuckDuckBot) and AI search answer crawlers
+#   are fully permitted to crawl public content for discovery and citation.
+# - AI training crawlers can be governed separately based on corporate preference,
+#   ensuring balanced discoverability without blocking legitimate search/AEO visibility.

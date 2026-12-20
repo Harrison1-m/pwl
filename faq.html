@@ -3,8 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Powerful Leather Works - FAQ</title>
-    <link rel="icon" href="assets/favicon-1.webp" type="image.webp" />
+    <title>Frequently Asked Questions | Powerful Leather Works</title>
+    <meta name="description" content="Find answers to common questions about our handmade stitch balls, customization options, bulk ordering, shipping, and sports equipment repairs." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://powerfulleatherworks.co.ke/faq.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Powerful Leather Works" />
+    <meta property="og:title" content="Frequently Asked Questions | Powerful Leather Works" />
+    <meta property="og:description" content="Find answers to common questions about our handmade stitch balls and custom orders in Kenya." />
+    <meta property="og:url" content="https://powerfulleatherworks.co.ke/faq.html" />
+    <meta property="og:image" content="https://powerfulleatherworks.co.ke/images/hero-desktop.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Frequently Asked Questions | Powerful Leather Works" />
+    <meta name="twitter:description" content="Find answers to common questions about our handmade stitch balls and custom orders in Kenya." />
+    <meta name="twitter:image" content="https://powerfulleatherworks.co.ke/images/hero-desktop.webp" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://powerfulleatherworks.co.ke/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FAQ",
+          "item": "https://powerfulleatherworks.co.ke/faq.html"
+        }
+      ]
+    }
+    </script>
+    <link rel="icon" href="assets/favicon-1.webp" type="image/webp" />
 
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="faq.css" />
@@ -284,72 +317,6 @@
       </div>
     </footer>
 
-    <script>
-      // Toggle hamburger menu
-      document
-        .querySelector(".hamburger")
-        .addEventListener("click", function () {
-          document.querySelector(".nav-links").classList.toggle("active");
-          this.classList.toggle("active");
-        });
-
-      // Close menu when a link is clicked (optional)
-      document.querySelectorAll(".nav-links a").forEach((link) => {
-        link.addEventListener("click", function () {
-          document.querySelector(".nav-links").classList.remove("active");
-          document.querySelector(".hamburger").classList.remove("active");
-        });
-      });
-
-      // Toggle FAQ answers
-      function toggleFaq(element) {
-        const answer = element.nextElementSibling;
-        const icon = element.querySelector(".faq-icon");
-
-        if (answer.classList.contains("active")) {
-          answer.classList.remove("active");
-          icon.classList.remove("rotate");
-        } else {
-          // Close all other FAQs
-          document
-            .querySelectorAll(".faq-answer")
-            .forEach((ans) => ans.classList.remove("active"));
-          document
-            .querySelectorAll(".faq-icon")
-            .forEach((ic) => ic.classList.remove("rotate"));
-
-          // Open clicked FAQ
-          answer.classList.add("active");
-          icon.classList.add("rotate");
-        }
-      }
-
-      // Filter FAQs by category
-      document.querySelectorAll(".category-button").forEach((button) => {
-        button.addEventListener("click", (e) => {
-          e.preventDefault();
-          const category = button.getAttribute("data-category");
-
-          // Update active button
-          document
-            .querySelectorAll(".category-button")
-            .forEach((btn) => btn.classList.remove("active"));
-          button.classList.add("active");
-
-          // Filter FAQs
-          const faqs = document.querySelectorAll(".faq-item");
-          faqs.forEach((faq) => {
-            if (
-              category === "all" ||
-              faq.getAttribute("data-category") === category
-            ) {
-              faq.style.display = "block";
-            } else {
-              faq.style.display = "none";
-            }
-          });
-        });
-      });
-    </script>
+    <script src="main.js" defer></script>
   </body>
 </html>
